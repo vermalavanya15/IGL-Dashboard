@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../public"
+		},
+		{
+			"path": "../../.."
+		},
+		{
+			"path": "../../../../Downloads/c++"
+		},
+		{
+			"path": "../../../../Downloads/c++/dsalab"
+		},
+		{
+			"path": "../../../../Downloads/IGL_INTERNSHIP"
+		}
+	],
+	"settings": {}
+}
